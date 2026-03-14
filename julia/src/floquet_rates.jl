@@ -1,6 +1,6 @@
 using LinearAlgebra
 
-# The onehot(n, k) function is defined in src/functions.jl
+# The onehot(n, k) function is defined in src/helper_functions.jl
 include("helper_functions.jl")
 
 function floquet(H_0, H_int, ω, n_ph, meas_vec)

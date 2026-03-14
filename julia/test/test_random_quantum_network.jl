@@ -7,9 +7,7 @@ using LinearAlgebra
 using Random
 using StatsBase
 
-# Constants
-const fs = 1 / (2.4189e-2)
-const eV = 1 / (fs * 0.6582)
+# fs and eV constants defined in runtests.jl
 
 @testset "Random Quantum Network Generation" begin
     N = 10
