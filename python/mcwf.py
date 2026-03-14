@@ -26,7 +26,8 @@ for count in range(sample):
         dP = np.sum(dps)
         # test
         if dP < u:
-            temp = (np.eye(len(psi0))-1j*Heff.T.conjugate()*dt)@(waves[-1])
+            # No-jump evolution: Eq. 5 in Castin, Dalibard & Mølmer, arXiv:0805.4002
+            temp = (np.eye(len(psi0))-1j*Heff*dt)@(waves[-1])
         else:
             # new random number
             u = np.random.random()

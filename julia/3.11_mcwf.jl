@@ -27,7 +27,8 @@ for count in 1:num_samples
         dps = [real(dt * (ψt' * (L'*L) * ψt)) for L in Ls]
         dP = sum(dps) # renormalization factor 1 - dP
         if dP < u
-            temp = (I(d) - im * H_eff' * dt) * ψt
+            # No-jump evolution: Eq. 5 in Castin, Dalibard & Mølmer, arXiv:0805.4002
+            temp = (I(d) - im * H_eff * dt) * ψt
         else
             u = rand()
             Q = cumsum(dps) / dP
