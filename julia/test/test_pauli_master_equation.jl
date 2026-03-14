@@ -9,9 +9,7 @@ using Random
 include("../src/pauli.jl")
 include("../src/bloch_redfield_tensor.jl") # For S() function
 
-# Constants
-const fs = 1 / (2.4189e-2)
-const eV = 1 / (fs * 0.6582)
+# fs and eV constants defined in runtests.jl
 
 @testset "Pauli Master Equation Tests" begin
     N = 3
